@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Generated pipeline data and outputs (regenerate with run_pipeline.py)
+data/
+*.db
+*.sqlite
+*.sqlite3
+
+# Local tooling
+.env
+.DS_Store
+.vscode/
+.idea/
+
+# Kaggle credentials and dataset: never commit
+kaggle.json
+data/
